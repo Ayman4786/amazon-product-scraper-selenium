@@ -1,0 +1,47 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+.venv/
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Selenium / Logs
+
+*.log
+
+# Environment Variables
+
+.env
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Generated Output Files
+
+output/*.csv
+output/*.json
+output/*.xlsx
+output/*.txt
+
+# Temporary Files
+
+*.tmp

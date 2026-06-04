@@ -1,0 +1,18 @@
+import json
+
+
+def save_json(products, filename="output/products.json"):
+    with open(
+        filename,
+        "w",
+        encoding="utf-8"
+    ) as file:
+
+        json.dump(
+            products,
+            file,
+            ensure_ascii=False,
+            indent=4
+        )
+
+    print(f"JSON saved successfully: {filename}")
